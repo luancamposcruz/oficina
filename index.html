@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oficina Brasil Macaé</title>
+<meta name="claude:search" content="Site institucional de uma empresa de solda, usinagem e caldeiraria em Macaé, RJ, com serviços, obras realizadas, prêmio, endereço e formulário de orçamento. Visual industrial em azul-marinho, azul e verde, com fotos e galeria das obras. Site de empresa metalúrgica e de serralheria.">
+<meta name="description" content="Oficina Brasil — soldas elétricas, usinagem, caldeiraria e reparos em geral em Macaé/RJ há mais de 30 anos. Premiada no Prêmio Petrobras – Bacia de Campos. WhatsApp (22) 99885-7003.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: técnico, sólido, direto — empresa de usinagem que entrega peça certa no prazo
+   IDEA: ordem de serviço / desenho técnico de chão de fábrica
+   PICTURE: foto da passarela de aço do portal antigo, em moldura
+   COLOUR and TYPE: grafite #202A35 e azul industrial #003B71 dominam, verde Brasil #008C45 nas ações, amarelo metálico #F4C542 de destaque; Barlow Condensed + Barlow
+   LAYOUT: cabeçalho com logotipo, faixas largas, herói escuro, contato e rodapé completos */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161e27);--soft:light-dark(#f2f4f6,#1d2731);--ink:light-dark(#202A35,#eceff3);--mut:light-dark(#4f5b68,#a9b3bf);--navy:#003B71;--deep:#202A35;--b:light-dark(#003B71,#7fb0e0);--g:#008C45;--gd:light-dark(#008C45,#4cc585);--y:#F4C542;--line:light-dark(#dde2e8,#2c3846)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(32px,4.5vw,46px)}h3{font-size:24px}
+a{color:inherit}.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 17px Barlow,sans-serif}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.p{background:var(--y);color:#202A35}.s{border-color:currentColor;color:inherit;background:transparent}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,#fff 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #dde2e8}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{margin-right:auto;display:flex}.brand img{height:44px;width:auto;display:block}
+.links{display:flex;gap:4px;flex-wrap:wrap}.links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;color:#202A35}
+.links a:hover{background:#f2f4f6}
+.nav .btn{min-height:44px;padding:0 16px;background:var(--navy);color:#fff}
+@media(max-width:860px){.links{display:none}}@media(max-width:420px){.brand img{height:34px}.nav .btn{padding:0 12px;font-size:15px}}
+</style>
+<header><nav class="nav" aria-label="Principal">
+  <a class="brand" href="#inicio"><img src="logo-full.png" alt="Oficina Brasil"></a>
+  <div class="links"><a href="#servicos">Serviços</a><a href="#obras">Obras e fotos</a><a href="#sobre">Nossa empresa</a><a href="#contato">Contato</a></div>
+  <a class="btn" href="#orcamento">Pedir orçamento</a>
+</nav></header>
+
+<style>
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,62px)}
+.hero p{font-size:19px;max-width:34em;color:#d5dbe2}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.stats div{border-left:3px solid var(--y);padding-left:12px}.stats b{display:block;font:700 30px/1 "Barlow Condensed",sans-serif}.stats span{font-size:14px;color:#c3cbd4}
+.photo{margin:0;position:relative}
+.photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px;display:block;box-shadow:0 20px 50px rgba(0,0,0,.35);border:6px solid #fff}
+.photo figcaption{position:absolute;left:18px;bottom:18px;background:var(--y);color:#202A35;font-weight:600;font-size:14px;padding:6px 12px;border-radius:8px}
+.photo::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border-radius:18px;background:var(--g);z-index:-1}
+.hero .photo{z-index:0}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.photo{order:-1}.stats b{font-size:24px}}
+</style>
+<section class="hero band" id="inicio"><div class="wrap">
+  <div>
+    <h1>Solda, usinagem e caldeiraria em Macaé há mais de 30 anos.</h1>
+    <p>Confecção e reparos em geral com qualidade, bom preço e rapidez na entrega. Empresa premiada pela Petrobras no Prêmio Petrobras – Bacia de Campos.</p>
+    <div class="cta"><a class="btn p" href="#orcamento">Solicitar orçamento</a><a class="btn s" href="https://wa.me/5522998857003">WhatsApp (22) 99885-7003</a></div>
+    <div class="stats"><div><b>30+ anos</b><span>em Macaé/RJ</span></div><div><b>1999–2001</b><span>Prêmio Petrobras</span></div><div><b>Obras públicas</b><span>em Macaé e região</span></div></div>
+  </div>
+  <figure class="photo"><img src="fotos/passarela-1.jpg" alt="Passarela de aço treliçada azul e branca sobre um canal em Macaé"><figcaption>Passarela de aço</figcaption></figure>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card svg{width:40px;height:40px;color:var(--b);margin-bottom:10px}
+.card p{margin:0;color:var(--mut);font-size:16px}
+.lead{color:var(--mut);max-width:44em;margin:0}
+</style>
+<section class="band" id="servicos"><div class="wrap">
+  <h2>Serviços</h2>
+  <p class="lead">Produção, reparos e serviços em geral de pequeno, médio e grande porte — desde estruturas simples, como grades e portões de aço, até as mais complexas, como passarelas e coberturas. Profissionais experientes acompanham cada etapa para entregar um serviço ágil, com qualidade e dentro das especificações que você definir.</p>
+  <div class="grid" id="svc"></div>
+</div></section>
+
+<style>
+.works{background:var(--navy);color:#fff}
+.works .lead{color:#dbe6f2;max-width:46em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 18px}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);background:transparent;color:#fff;font:600 15px Barlow,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--y);color:#202A35;border-color:var(--y)}
+.chips button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.gal button{position:relative;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#0a2a4d;aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gal button:hover img{transform:scale(1.04)}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(32,42,53,.9));color:#fff;font-weight:600;font-size:15px;text-align:left}
+.gal button:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(20,27,35,.94);display:none;align-items:center;justify-content:center;padding:56px 12px 20px}
+.lb.on{display:flex}
+.lb figure{margin:0;max-width:min(1100px,100%);text-align:center}
+.lb img{max-width:100%;max-height:78vh;border-radius:10px;display:block;margin:0 auto}
+.lb figcaption{color:#fff;margin-top:12px;font-weight:600}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:26px;cursor:pointer}
+.lb .x{top:12px;right:12px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
+@media(max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:16px}}
+</style>
+<section class="works band" id="obras"><div class="wrap">
+  <h2>Obras em Macaé e região</h2>
+  <p class="lead">Ao longo da nossa história, marcamos presença em diversas realizações importantes: guarda-corpos do Estádio Cláudio Moacyr (Moacyrzão), passarelas de aço, comportas, lixeiras públicas, grades de proteção, corrimãos, coberturas de policarbonato e brinquedos em aço para praças públicas.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar obras"></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="x" id="lbx" aria-label="Fechar">×</button><button class="pv" id="lbp" aria-label="Foto anterior">‹</button><button class="nx" id="lbn" aria-label="Próxima foto">›</button>
+  <figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure>
+</div>
+
+<style>
+.award{background:var(--soft)}
+.award .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.medal{width:120px;height:120px}
+.award p{margin:0;max-width:46em;color:var(--mut)}
+@media(max-width:560px){.award .wrap{grid-template-columns:1fr}.medal{width:90px;height:90px}}
+</style>
+<section class="award band"><div class="wrap">
+  <svg class="medal" viewBox="0 0 120 120" aria-hidden="true"><path d="M38 6h18l10 36H48zM64 6h18L72 42H54z" fill="#003B71"/><circle cx="60" cy="74" r="40" fill="#F4C542"/><circle cx="60" cy="74" r="30" fill="none" stroke="#202A35" stroke-width="3" opacity=".35"/><path d="M60 56l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z" fill="#008C45"/></svg>
+  <div><h2>Prêmio Petrobras – Bacia de Campos</h2><p>Entre 1999 e 2001, a Oficina Brasil foi reconhecida no Prêmio Petrobras – Bacia de Campos, que premiava as melhores empresas fornecedoras de serviços da região.</p></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.about li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:12px}
+.about li::before{content:"";flex:none;width:12px;height:12px;margin-top:8px;border-radius:3px;background:var(--g);box-shadow:3px 3px 0 var(--y)}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about band" id="sobre"><div class="wrap">
+  <div>
+    <h2>Nossa empresa</h2>
+    <p>Estamos há mais de 30 anos em Macaé, no estado do Rio de Janeiro, a 182 km da capital, prestando serviços de soldas elétricas, usinagem, caldeiraria, oxigênio e reparos em geral.</p>
+    <p>Durante todo esse tempo crescemos, nos atualizamos e nos tornamos empresa de referência na região. É buscando aprimorar sempre nossos conhecimentos, nossas práticas e a qualidade do atendimento que a Oficina Brasil se mantém requisitada na sua área.</p>
+  </div>
+  <ul>
+    <li><span><b>Qualidade</b> — serviço bem executado, do reparo à estrutura completa.</span></li>
+    <li><span><b>Bom preço</b> — orçamento justo e transparente.</span></li>
+    <li><span><b>Rapidez na entrega</b> — prazo combinado e cumprido.</span></li>
+    <li><span><b>Experiência</b> — mais de 30 anos e reconhecimento da Petrobras.</span></li>
+  </ul>
+</div></section>
+
+<style>
+.contact{background:var(--soft)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px)}
+.info dl{margin:0;display:grid;gap:16px}.info dt{font-weight:600;color:var(--gd);font-size:15px}.info dd{margin:0;font-size:18px}
+.info .btn{margin-top:20px;background:var(--navy);color:#fff}
+form{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px);display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Barlow,sans-serif;min-height:46px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .btn{background:var(--g);color:#fff}
+#ok{margin:0;font-size:15px;color:var(--mut)}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}@media(max-width:480px){.row{grid-template-columns:1fr}}
+</style>
+<section class="contact band" id="contato"><div class="wrap">
+  <div class="info">
+    <h2>Contato e localização</h2>
+    <dl id="dl">
+      <div><dt>Endereço</dt><dd>Rua Elias Andrade de Oliveira, 241<br>Macaé/RJ</dd></div>
+    </dl>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rua+Elias+Andrade+de+Oliveira,+241,+Maca%C3%A9+-+RJ">Abrir no Google Maps</a>
+  </div>
+  <form id="orcamento" novalidate>
+    <h3>Solicite um orçamento</h3>
+    <div class="row"><label>Nome<input id="f-nome" autocomplete="name"></label><label>Empresa<input id="f-emp" autocomplete="organization"></label></div>
+    <div class="row"><label>Telefone<input id="f-tel" type="tel" autocomplete="tel"></label><label>Serviço<select id="f-svc"></select></label></div>
+    <label>Descreva o serviço<textarea id="f-msg" placeholder="O que precisa ser feito, material, medidas, quantidade, prazo…"></textarea></label>
+    <button class="btn" type="submit">Enviar pedido</button>
+    <p id="ok" aria-live="polite">Se tiver desenho técnico ou fotos, envie em seguida pelo WhatsApp ou e-mail.</p>
+  </form>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#c3cbd4;border-top:4px solid var(--y);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer .lg{background:#fff;border-radius:10px;padding:8px 12px;display:inline-block}footer .lg img{height:32px;display:block}
+.wa{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;display:none;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px}
+</style>
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span class="lg"><img src="logo-full.png" alt="Oficina Brasil"></span>
+  <div>Soldas, usinagem e caldeiraria · WhatsApp <a href="https://wa.me/5522998857003">(22) 99885-7003</a> · Rua Elias Andrade de Oliveira, 241 — Macaé/RJ</div>
+  <div>© <span id="yr"></span> Oficina Brasil. Todos os direitos reservados.</div>
+</div></footer>
+<a class="wa" id="wa" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.7 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg></a>
+
+<script>
+{
+/* ===== CONFIGURAÇÃO — preencha com os dados da empresa ===== */
+const CONTATO = {
+  telefone: '',
+  whatsapp: '5522998857003',   // só dígitos com DDI e DDD
+  email:    '',   // ex.: 'contato@oficinabrasilmacae.com.br'
+  horario:  'Segunda a sexta, das 8h às 17h'
+};
+
+const ic = {
+  lathe:'<path d="M3 9h4v6H3zM7 11h12v2H7zM19 9h2v6h-2zM12 15v4M10 19h4"/>',
+  mill:'<path d="M9 2h6v5H9zM11 7h2v6h-2zM10 13h4l-2 3zM3 19h18M5 19v-2h14v2"/>',
+  weld:'<path d="M4 20l8-8M12 12l3-3 3 3-3 3zM17 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/>',
+  draw:'<path d="M4 4h16v16H4zM4 9h16M9 9v11M13 13h4M13 16h4"/>',
+  fix:'<path d="M14 6a4 4 0 0 0 5 5l-9 9-4-4 9-9a4 4 0 0 0-1-1zM5 19l1 1"/>',
+  flame:'<path d="M12 3c3 4 5 6 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>',
+  gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+  frame:'<path d="M3 20V8l9-5 9 5v12M3 12h18M8 12v8M16 12v8M3 20h18"/>'
+};
+const svc = [
+  ['weld','Soldas elétricas','Soldagem de estruturas, peças e equipamentos, na oficina ou no local.'],
+  ['lathe','Usinagem','Torneamento e fresagem de peças conforme desenho, amostra ou especificação.'],
+  ['flame','Oxigênio','Corte e aquecimento de chapas e perfis metálicos com oxigênio.'],
+  ['frame','Caldeiraria','Estruturas em aço: grades, portões, guarda-corpos, passarelas e coberturas.'],
+  ['draw','Produção','Fabricação sob medida de pequeno, médio e grande porte.'],
+  ['fix','Reparos','Recuperação de estruturas, peças e equipamentos danificados ou desgastados.'],
+  ['gear','Serviços em geral','Prestação de serviços metalúrgicos conforme a necessidade do cliente.']
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('svc').innerHTML = svc.map(([k,t,d]) =>
+  `<article class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[k]}</svg><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join('');
+document.getElementById('f-svc').innerHTML = svc.map(s => `<option>${esc(s[1])}</option>`).join('') + '<option>Outro</option>';
+
+const fotos = [
+  ['passarela-1','Passarelas','Passarela de aço treliçada'],
+  ['passarela-2','Passarelas','Passarela instalada sobre o canal'],
+  ['passarela-3','Passarelas','Içamento da passarela'],
+  ['estadio-1','Estádio Moacyrzão','Guarda-corpos da arquibancada'],
+  ['estadio-2','Estádio Moacyrzão','Instalação dos guarda-corpos'],
+  ['estadio-3','Estádio Moacyrzão','Corrimão de escada'],
+  ['estadio-4','Estádio Moacyrzão','Arquibancada do Moacyrzão'],
+  ['estadio-5','Estádio Moacyrzão','Gradil de proteção'],
+  ['comporta-1','Comportas','Içamento de comporta'],
+  ['comporta-2','Comportas','Instalação de comporta'],
+  ['comporta-3','Comportas','Comportas instaladas'],
+  ['lixeira-1','Lixeiras públicas','Lixeiras para a cidade de Macaé'],
+  ['lixeira-2','Lixeiras públicas','Lixeiras em aço prontas para entrega'],
+  ['lixeira-3','Lixeiras públicas','Lote de lixeiras públicas'],
+  ['rampa-1','Rampa móvel','Rampa móvel com guarda-corpo'],
+  ['rampa-2','Rampa móvel','Rampa móvel em fabricação']
+];
+const cats = ['Todas', ...new Set(fotos.map(f => f[1]))];
+let cat = 'Todas', vis = fotos;
+const gal = document.getElementById('gal'), chips = document.getElementById('chips');
+const drawGal = () => {
+  vis = cat === 'Todas' ? fotos : fotos.filter(f => f[1] === cat);
+  chips.innerHTML = cats.map(c => `<button type="button" aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  gal.innerHTML = vis.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar: ${esc(f[2])}"><img src="fotos/${f[0]}-p.jpg" alt="${esc(f[2])}" loading="lazy"><span>${esc(f[2])}</span></button>`).join('');
+};
+chips.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cat = b.dataset.c; drawGal(); } });
+const lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbc = document.getElementById('lbc');
+let cur = 0, last = null;
+const show = i => { cur = (i + vis.length) % vis.length; const f = vis[cur]; lbi.src = 'fotos/' + f[0] + '.jpg'; lbi.alt = f[2]; lbc.textContent = f[1] + ' — ' + f[2]; };
+const close = () => { lb.classList.remove('on'); document.body.style.overflow = ''; if (last) last.focus(); };
+gal.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; last = b; show(+b.dataset.i); lb.classList.add('on'); document.body.style.overflow = 'hidden'; document.getElementById('lbx').focus(); });
+document.getElementById('lbx').addEventListener('click', close);
+document.getElementById('lbp').addEventListener('click', () => show(cur - 1));
+document.getElementById('lbn').addEventListener('click', () => show(cur + 1));
+lb.addEventListener('click', e => { if (e.target === lb) close(); });
+document.addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+drawGal();
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+const dl = document.getElementById('dl');
+const add = (t, html) => { const d = document.createElement('div'); d.innerHTML = `<dt>${esc(t)}</dt><dd>${html}</dd>`; dl.appendChild(d); };
+const digits = s => s.replace(/\D/g, '');
+if (CONTATO.telefone) add('Telefone', `<a href="tel:+55${digits(CONTATO.telefone)}">${esc(CONTATO.telefone)}</a>`);
+if (CONTATO.whatsapp) add('WhatsApp', `<a href="https://wa.me/${digits(CONTATO.whatsapp)}">(22) 99885-7003</a>`);
+if (CONTATO.email) add('E-mail', `<a href="mailto:${esc(CONTATO.email)}">${esc(CONTATO.email)}</a>`);
+if (CONTATO.horario) add('Horário', esc(CONTATO.horario));
+const wa = document.getElementById('wa');
+if (CONTATO.whatsapp) { wa.href = 'https://wa.me/' + digits(CONTATO.whatsapp); wa.style.display = 'grid'; }
+
+const ok = document.getElementById('ok');
+document.getElementById('orcamento').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  if (!v('f-nome')) { ok.textContent = 'Por favor, informe seu nome.'; document.getElementById('f-nome').focus(); return; }
+  const msg = `Olá, Oficina Brasil! Sou ${v('f-nome')}${v('f-emp') ? ', da ' + v('f-emp') : ''}${v('f-tel') ? ' (' + v('f-tel') + ')' : ''}.\nServiço: ${v('f-svc')}\n${v('f-msg')}`;
+  let url = '';
+  if (CONTATO.whatsapp) url = 'https://wa.me/' + digits(CONTATO.whatsapp) + '?text=' + encodeURIComponent(msg);
+  else if (CONTATO.email) url = 'mailto:' + CONTATO.email + '?subject=' + encodeURIComponent('Pedido de orçamento') + '&body=' + encodeURIComponent(msg);
+  if (url) {
+    const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    ok.textContent = 'Abrindo sua mensagem pronta para envio…';
+  } else {
+    ok.textContent = 'Obrigado! Para concluir, chame no WhatsApp (22) 99885-7003.';
+  }
+});
+}
+</script>
+</body>
+</html>
